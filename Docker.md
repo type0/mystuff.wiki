@@ -1,17 +1,17 @@
-#list containers
+# list containers
 docker ps -a
 docker ps -l
 
-#attach to bash on container and get a bash shell
+# attach to bash on container and get a bash shell
 docker exec -it <container_id> bash
 
 reference:
 https://stackoverflow.com/questions/30172605/how-to-get-into-a-docker-container
 
-#View Logs for a Docker Container
+# View Logs for a Docker Container
 docker logs <container_id>
 
-# get a container's info
+# Get a container's info
 docker inspect <container_id>
 
 
@@ -22,7 +22,7 @@ reference:
 https://stackoverflow.com/questions/17157721/how-to-get-a-docker-containers-ip-address-from-the-host
 
 
-->>>posh-docker
+# posh-docker (powershell addon for auto-complete)
 http://ricostacruz.com/cheatsheets/docker.html
 
 # Download a Docker Container
