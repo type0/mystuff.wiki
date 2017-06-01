@@ -6,12 +6,9 @@ docker ps -l
 docker exec -it <container_id> bash
 
 reference:
-https://stackoverflow.com/questions/30172605/how-to-get-into-a-docker-container
+[stack overflow](https://stackoverflow.com/questions/30172605/how-to-get-into-a-docker-container)
 
-# View Logs for a Docker Container
-docker logs <container_id>
-
-# Get a container's info
+# get a container's info
 docker inspect <container_id>
 
 
@@ -19,7 +16,7 @@ docker inspect <container_id>
 docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' <container_id or container_name>
 
 reference:
-https://stackoverflow.com/questions/17157721/how-to-get-a-docker-containers-ip-address-from-the-host
+[stack overflow](https://stackoverflow.com/questions/17157721/how-to-get-a-docker-containers-ip-address-from-the-host)
 
 
 # posh-docker (powershell addon for auto-complete)
